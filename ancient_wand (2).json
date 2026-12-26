@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["  C", " S ", "S  "], "key": {"C": {"item": "minecraft:nether_star"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "wandcraft:ancient_wand"}}

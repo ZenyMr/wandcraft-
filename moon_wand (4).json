@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["  C", " S ", "S  "], "key": {"C": {"item": "minecraft:quartz"}, "S": {"item": "minecraft:stick"}}, "result": {"item": "wandcraft:moon_wand"}}

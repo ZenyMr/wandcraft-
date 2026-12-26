@@ -1,0 +1,15 @@
+{
+ "itemGroup.wandcraft": "Магия",
+ "item.wandcraft.oak_wand": "Дубовая палочка",
+ "item.wandcraft.ember_wand": "Угольная палочка",
+ "item.wandcraft.moon_wand": "Лунная палочка",
+ "item.wandcraft.ancient_wand": "Древняя палочка",
+ "spell.wandcraft.fire": "Огненный луч",
+ "spell.wandcraft.frost": "Ледяные оковы",
+ "spell.wandcraft.storm": "Удар грозы",
+ "spell.wandcraft.gust": "Порыв ветра",
+ "spell.wandcraft.heal": "Исцеление",
+ "spell.wandcraft.shield": "Щит",
+ "spell.wandcraft.blink": "Прыжок сквозь пространство",
+ "spell.wandcraft.reveal": "Прозрение"
+}

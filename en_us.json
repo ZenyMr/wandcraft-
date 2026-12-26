@@ -1,0 +1,15 @@
+{
+ "itemGroup.wandcraft": "Wandcraft",
+ "item.wandcraft.oak_wand": "Oak Wand",
+ "item.wandcraft.ember_wand": "Ember Wand",
+ "item.wandcraft.moon_wand": "Moon Wand",
+ "item.wandcraft.ancient_wand": "Ancient Wand",
+ "spell.wandcraft.fire": "Fire Ray",
+ "spell.wandcraft.frost": "Frost Bind",
+ "spell.wandcraft.storm": "Storm Strike",
+ "spell.wandcraft.gust": "Gust",
+ "spell.wandcraft.heal": "Mend",
+ "spell.wandcraft.shield": "Ward",
+ "spell.wandcraft.blink": "Blink",
+ "spell.wandcraft.reveal": "Reveal"
+}
